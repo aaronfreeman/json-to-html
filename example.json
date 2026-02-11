@@ -1,0 +1,64 @@
+{
+  "date": "February 11, 2026",
+  "sources": [
+    {
+      "name": "Hacker News",
+      "icon": "🔥",
+      "articles": [
+        {
+          "title": "GLM-5: From Vibe Coding to Agentic Engineering",
+          "url": "https://z.ai/blog/glm-5",
+          "description": "z.ai releases GLM-5 with agentic capabilities",
+          "points": 93,
+          "comments": 34
+        },
+        {
+          "title": "Ex-GitHub CEO launches a new developer platform for AI agents",
+          "url": "https://entire.io/blog/hello-entire-world/",
+          "description": "Entire.io debuts as a platform for AI development",
+          "points": 582,
+          "comments": 544
+        },
+        {
+          "title": "The Singularity will occur on a Tuesday",
+          "url": "https://campedersen.com/singularity",
+          "description": "Massive discussion on AI timelines",
+          "points": 1277,
+          "comments": 687
+        }
+      ]
+    },
+    {
+      "name": "TLDR Tech",
+      "icon": "📱",
+      "articles": [
+        {
+          "title": "Minions: Stripe's one-shot coding agents",
+          "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
+          "description": "Stripe merges 1000+ AI-generated PRs weekly with their Minions agents"
+        },
+        {
+          "title": "Ship types, not docs",
+          "url": "https://shiptypes.com/",
+          "description": "Schema-first API design for better DX and AI agent compatibility"
+        }
+      ]
+    },
+    {
+      "name": "Medium",
+      "icon": "✍️",
+      "articles": [
+        {
+          "title": "I Built a Quantum Simulator in Go",
+          "url": "https://medium.com/itnext/i-built-a-quantum-simulator-in-go-and-its-not-as-hard-as-you-think-98f73f2d2aea",
+          "description": "A look under the hood of a simple quantum simulator"
+        },
+        {
+          "title": "GPT-5.3-Codex: The Model That Built Itself",
+          "url": "https://medium.com/data-science-collective/gpt-5-3-codex-the-model-that-built-itself-6946670037f9",
+          "description": "Deep dive on OpenAI's self-improving coding agent"
+        }
+      ]
+    }
+  ]
+}

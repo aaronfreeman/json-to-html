@@ -1,0 +1,14 @@
+# Binaries
+json-to-html
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Generated templ files
+*_templ.go
